@@ -119,7 +119,9 @@ public class DangNhap extends javax.swing.JFrame {
 
     public static void main(String[] args) {
         java.awt.EventQueue.invokeLater(() -> {
-            DangNhap cuaSo = new DangNhap();
+            // Tạm bỏ qua đăng nhập trong giai đoạn phát triển vì chưa tạo tài khoản.
+            // Khi hoàn thiện xác thực, đổi lại thành new DangNhap().
+            ManHinhChinh cuaSo = new ManHinhChinh();
             cuaSo.setLocationRelativeTo(null);
             cuaSo.setVisible(true);
         });

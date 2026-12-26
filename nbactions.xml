@@ -17,7 +17,8 @@
         <properties>
             <exec.executable>${java.home}/bin/java</exec.executable>
             <exec.args>-classpath %classpath ${exec.mainClass}</exec.args>
-            <exec.mainClass>${packageClassName}</exec.mainClass>
+            <!-- Run File cũng mở ứng dụng; SachFormXuLy chỉ là lớp hỗ trợ, không phải điểm khởi chạy. -->
+            <exec.mainClass>giaodien.DangNhap</exec.mainClass>
         </properties>
     </action>
 </actions>

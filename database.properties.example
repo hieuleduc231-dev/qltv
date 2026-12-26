@@ -1,0 +1,4 @@
+# Sao chép file này thành database.properties rồi điền thông tin MySQL local.
+url=jdbc:mysql://localhost:3306/qltv?connectionTimeZone=Asia/Ho_Chi_Minh&characterEncoding=UTF-8
+user=root
+password=
