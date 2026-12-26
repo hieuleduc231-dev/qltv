@@ -1,0 +1,20 @@
+QUẢN LÝ THƯ VIỆN – BỘ FORM THIẾT KẾ UI/UX
+
+1. Giải nén, mở NetBeans > File > Open Project > QuanLyThuVien_ThietKe.
+2. Source Packages > giaodien > mở Form và chọn Design để kéo thả.
+3. DangNhap và ManHinhChinh là JFrame Form; các màn hình nghiệp vụ và nhóm menu là JPanel Form.
+4. Các icon PNG nằm trong src/main/resources/giaodien/bieutuong. Có thể chọn lại icon trong Properties của nút hoặc nhãn. Không xóa thư mục tài nguyên.
+5. Chỉ dựng giao diện. Không có xử lý nút, xác thực, chuyển màn hình, JDBC, MySQL, CRUD hay tính toán.
+6. Mọi bảng, ô nhập, tên người dùng và giá trị thống kê đều không có dữ liệu mẫu. Menu Sách mở sẵn, các nhóm menu còn lại có Form riêng để tích hợp.
+7. Tên lớp/biến tiếng Việt không dấu, nội dung giao diện tiếng Việt có dấu.
+
+CHẠY THỬ GIAO DIỆN
+- Cần JDK 17 trở lên. Mở thư mục có pom.xml bằng File > Open Project.
+- F6: mở màn hình Đăng nhập.
+- Shift+F6 hoặc chuột phải lên file .java > Run File: mở riêng bất kỳ Form nào.
+- Để mở màn hình quản lý chính, chạy riêng ManHinhChinh.java.
+- Nếu đang mở bản cũ, đóng project cũ trước, giải nén bản mới ở thư mục khác rồi mở project mới.
+- Mọi phương thức main chỉ phục vụ xem giao diện, không xử lý chức năng.
+- Neu NetBeans bi loi plugin Maven, co the chay thu bang file ChayThuGiaoDien.jar (JDK 17 tro len).
+  Mo CMD tai thu muc project: java -jar ChayThuGiaoDien.jar
+  Xem man hinh chinh: java -cp ChayThuGiaoDien.jar giaodien.ManHinhChinh
